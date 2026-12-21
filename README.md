@@ -10,13 +10,25 @@ This repository is part parenting story, part how-to guide, and part command-lin
 
 The Python tool is called **MusicGrab**, but the software is only half the project. The other half is the idea that a child should be able to press play, explore, replay a favorite song fifty times, and make music his own.
 
+
 ## Why I did this
 
-I wanted my son to have music of his own. Not a children's profile inside a streaming app. Not a tablet with a music feature buried among a hundred other things. An actual little music player, with actual files on it, that he could pick up and use.
+### Story time!
+When I was a kid, I had this old iPod knockoff called an iRiver. It's real, look it up. My parents were not technologically advanced, so I was forced to figure out Limewire and iTunes and CD ripping, ironically a bridge into l33t computer skillz. 
+
+This device was so janky. It froze up every 20 minutes, and needed a hard reset via one of those inset reset buttons. I ended up keeping a toothpick in the silicon case, and during the course of a long drive, I may have reset it three or four times.
+
+And I LOVED IT. I had everything on there - Dad's old CDs, Ohio is for Lovers emo, Broadway shows like Rent, popular new stuff, and even rips of standup comedy like Mitch Hedberg. 
+
+It was mine. And there was no app store where I could've also downloaded Fortnite and put in a credit card.
+
+### Thinking of my kids...
+
+I wanted my eldest son to have music of his own. Not a children's profile inside a streaming app. Not a tablet with a music feature buried among a hundred other things. An actual little music player, with actual files on it, that he could pick up and use.
 
 I'm not trying to turn the clock back on every piece of technology in our house. I just don't think every childhood experience needs to be mediated by a marketplace, a subscription, or a system trying to predict the next thing we'll click. Music is too good for that. A cheap player full of songs somebody chose with care seemed like a pretty nice alternative.
 
-There is also something wonderful about the old mixtape model. Someone puts in the effort. They choose the songs, arrange the collection, and hand it over. The recipient gets to discover the music on their own terms. In this case, I'm making the mixtapes for my kid, and he gets to decide what he actually likes.
+There is also something wonderful about the old mixtape model. Someone puts in the effort. They choose the songs, arrange the collection, and hand it over. The recipient gets to discover the music on their own terms. In this case, I'm making the mixtapes for my kid, and he gets to decide what he actually likes. Someday, he'll do it himself.
 
 ## The hardware: a cheap, dumb MP3 player
 
@@ -30,6 +42,8 @@ But I liked the **color options** and the **simplicity**, and battery life had b
 
 As my son has gone from **three to four years old**, it has been **perfect for him**.
 
+(Don't forget a kid-safe pair of headphones with a max audio lock, I used the ones made for the Tonies box.)
+
 That's the whole hardware philosophy. The computer can be complicated. The process of making the music library can be complicated. The thing the child holds doesn't need to be.
 
 ## The mixtape part
@@ -38,11 +52,13 @@ The music is deliberately selected by a person. That's the point.
 
 I want my son to have the chance to encounter music from different eras, genres, and artists, including the rock and roll I love, without requiring a platform to choose it for him. Maybe he loves my picks. Maybe he develops opinions that are completely his own. Either way, the collection is something we can talk about, change, and grow together.
 
-This isn't a claim that every family needs to ditch streaming. It's one small experiment in giving a child a music experience with fewer distractions and more ownership. The listener is in charge, not the feed.
+This isn't a claim that every family needs to ditch streaming. It's one small experiment in giving a child a music experience with fewer distractions and more ownership. The listener is in charge.
 
 ## Why there's a Python script in a parenting project
 
-Making the mixtapes turned out to be much more tedious than listening to them.
+Making the mixtapes turned out to be much more tedious than expected. I'd end up doing it at night after both children were asleep, and just doing a ton of manual Googling, typing, labeling.
+
+You may think that's ridiculous, and fine! Those with multiple little kids and a stressful day-job know that moments of solace are precious.
 
 My workflow started with `yt-dlp` to retrieve an audio file from a YouTube video I was permitted to download. Then I had to name the MP3, open **Kid3** to set the artist and song title, search Google Images for some suitable band or album artwork, and make sure the image was square so the little player would display it properly. Every song involved the same fiddly work.
 
@@ -89,7 +105,9 @@ ffprobe -version
 
 ### 2. (Optional) Configure artwork search
 
-**You can skip this step.** Cover art is entirely optional: without it, MusicGrab still saves a correctly named MP3 with artist and title tags. Pictures are a nice extra for kids who can't read the screen yet.
+**You can skip this step.** Cover art is entirely optional: without it, MusicGrab still saves a correctly named MP3 with artist and title tags. Pictures are a nice extra for kids who can't read the screen yet. 
+
+I found this particularly time consuming, but you could still do it manually.
 
 To search for artwork automatically, MusicGrab uses [SerpApi's Google Images results API](https://serpapi.com/images-results) to fetch candidate artwork. **SerpApi is a third-party service, not an official free Google Images API.** It requires an API key, and account quotas or fees may apply.
 
